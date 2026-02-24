@@ -1,0 +1,14 @@
+{
+  "name": "droona-website",
+  "version": "1.0.0",
+  "description": "Static website for Droonacharya Ko Chelo - GitHub Pages",
+  "type": "module",
+  "scripts": {
+    "build": "bun run build.js",
+    "watch": "bun run build.js --watch"
+  },
+  "dependencies": {
+    "esbuild": "^0.19.0",
+    "sass": "^1.69.0"
+  }
+}
